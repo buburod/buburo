@@ -34,6 +34,14 @@
       "downloadURL": "https://github.com/buburod/webink-releases/releases/download/20261010/Webink-1.2.3-115.ipa",
       "versions": [
         {
+          "version": "1.2.5",
+          "buildVersion": "118",
+          "date": "2026-12-02",
+          "localizedDescription": "Fixed MangaKakalot source\nFixed PoseidonScans source\nFixed MHScans source\nFixed MangaStop source\nFixed RimuScan source\nAdded English SaiyanManga source\nAdded Spanish LerrCapitulo source\nSorted cloud-synced library by last read date\nFixed version verification for remote config updates\nUpdated dependencies and packages",
+          "size": 36761080,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.2.4",
           "buildVersion": "117",
           "date": "2026-10-29",
